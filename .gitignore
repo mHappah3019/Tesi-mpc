@@ -5,4 +5,7 @@
 *.pdf
 *.zip
 venv/
+.venv/
 PyWhatKit_DB.txt
+.DS_Store
+results/temp/
